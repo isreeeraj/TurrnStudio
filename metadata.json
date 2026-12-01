@@ -1,0 +1,8 @@
+{
+  "name": "Turrn Studio",
+  "description": "Turrn Studio is an independent multidisciplinary creative studio crafting cinematic visual worlds, distinctive brands, motion, and interactive digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
